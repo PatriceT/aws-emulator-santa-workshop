@@ -6,7 +6,7 @@ A fictional Christmas app used to test AWS Emulator on a real event-driven archi
 
 > Snapshot, not maintained. Tested on 15 December 2026: AWS Emulator 1.0.1244, AWS CLI 2.44.0, Terraform 1.17.3 (AWS provider 6.75.0, then 5.100.0), Python 3.12, Windows 11 + WSL 2 + Docker; real AWS account in eu-central-1 with Terraform 1.16.1, AWS provider 6.x, AWS CLI 2.40.3, boto3 1.45.1. All names, letters and children are fictional.
 
-Article: *link to be added*
+Article: [AWS Emulator vs a real AWS account: Santa's workshop, 15 services, 100 letters](https://dev.to/patricet/aws-emulator-vs-a-real-aws-account-santas-workshop-15-services-100-letters-4ncm) (dev.to)
 
 ![The elves' house](docs/atelier.png)
 

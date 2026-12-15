@@ -6,7 +6,7 @@ Une application de Noël fictive, pour tester AWS Emulator sur une vraie archite
 
 > Instantané, non maintenu. Testé le 15 décembre 2026 : AWS Emulator 1.0.1244, CLI AWS 2.44.0, Terraform 1.17.3 (provider AWS 6.75.0, puis 5.100.0), Python 3.12, Windows 11 + WSL 2 + Docker ; vrai compte AWS en eu-central-1 avec Terraform 1.16.1, provider AWS 6.x, CLI AWS 2.40.3, boto3 1.45.1. Les noms, les lettres et les enfants sont fictifs.
 
-Article : *lien à ajouter*
+Article : [version anglaise sur dev.to](https://dev.to/patricet/aws-emulator-vs-a-real-aws-account-santas-workshop-15-services-100-letters-4ncm) ; [version française sur LinkedIn](https://www.linkedin.com/pulse/latelier-du-p%C3%A8re-no%C3%ABl-aws-emulator-face-%C3%A0-un-vrai-compte-troutaud-czque/)
 
 ![La maison des lutins](docs/atelier.png)
 
