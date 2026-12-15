@@ -1,0 +1,73 @@
+{
+  "Comment": "Atelier du Père Noël : lecture, fabrication, emballage, tournée",
+  "StartAt": "Lire",
+  "States": {
+    "Lire": {
+      "Type": "Task", "Resource": "${ACT_LECTEUR}",
+      "Parameters": {"id.$": "$.id", "texte.$": "$.texte"},
+      "Retry": [{"ErrorEquals": ["States.Timeout"], "IntervalSeconds": 1, "MaxAttempts": 2}],
+      "TimeoutSeconds": 300, "ResultPath": "$.lecture", "Next": "Des voeux ?"
+    },
+    "Des voeux ?": {
+      "Type": "Choice",
+      "Choices": [{"Variable": "$.lecture.voeux[0]", "IsPresent": true, "Next": "Pause atelier"}],
+      "Default": "Sans voeu"
+    },
+    "Sans voeu": {"Type": "Succeed"},
+    "Pause atelier": {"Type": "Wait", "SecondsPath": "$.rythme", "Next": "Fabrication"},
+    "Fabrication": {
+      "Type": "Map", "ItemsPath": "$.lecture.voeux", "MaxConcurrency": 2,
+      "ItemSelector": {"id.$": "$.id", "jouet.$": "$$.Map.Item.Value"},
+      "ItemProcessor": {
+        "ProcessorConfig": {"Mode": "INLINE"},
+        "StartAt": "Fabriquer",
+        "States": {
+          "Fabriquer": {
+            "Type": "Task", "Resource": "arn:aws:states:::lambda:invoke",
+            "Parameters": {"FunctionName": "${FN_FABRICATION}", "Payload.$": "$"},
+            "OutputPath": "$.Payload",
+            "Retry": [{"ErrorEquals": ["Lambda.TooManyRequestsException", "Lambda.ServiceException"], "IntervalSeconds": 1, "MaxAttempts": 3, "BackoffRate": 2}],
+            "End": true
+          }
+        }
+      },
+      "ResultPath": "$.cadeaux", "Next": "Pause emballage"
+    },
+    "Pause emballage": {"Type": "Wait", "SecondsPath": "$.rythme", "Next": "Emballer"},
+    "Emballer": {
+      "Type": "Task", "Resource": "arn:aws:states:::dynamodb:updateItem",
+      "Parameters": {
+        "TableName": "${TABLE_LETTRES}", "Key": {"id": {"S.$": "$.id"}},
+        "UpdateExpression": "SET #s = :s, maj_le = :t, historique = list_append(historique, :h)",
+        "ExpressionAttributeNames": {"#s": "statut"},
+        "ExpressionAttributeValues": {
+          ":s": {"S": "emballee"}, ":t": {"S.$": "$$.State.EnteredTime"},
+          ":h": {"L": [{"M": {"statut": {"S": "emballee"}, "t": {"S.$": "$$.State.EnteredTime"}}}]}
+        }
+      },
+      "ResultPath": null, "Next": "Pause traineau"
+    },
+    "Pause traineau": {"Type": "Wait", "SecondsPath": "$.rythme", "Next": "Tournee"},
+    "Tournee": {
+      "Type": "Task", "Resource": "${ACT_TRAINEAU}",
+      "Parameters": {"id.$": "$.id", "ville.$": "$.ville"},
+      "Retry": [{"ErrorEquals": ["States.Timeout"], "IntervalSeconds": 1, "MaxAttempts": 2}],
+      "TimeoutSeconds": 300, "ResultPath": "$.tournee", "Next": "Reponse du Pere Noel"
+    },
+    "Reponse du Pere Noel": {
+      "Type": "Task", "Resource": "${ACT_ECRIVAIN}",
+      "Parameters": {"id.$": "$.id", "prenom.$": "$.prenom", "ville.$": "$.ville", "texte.$": "$.texte",
+                     "langue.$": "$.lecture.langue", "ton.$": "$.lecture.ton", "cadeaux.$": "$.cadeaux", "km.$": "$.tournee.km"},
+      "Retry": [{"ErrorEquals": ["States.Timeout"], "IntervalSeconds": 1, "MaxAttempts": 2}],
+      "TimeoutSeconds": 300, "ResultPath": "$.reponse", "Next": "Cadeau pret"
+    },
+    "Cadeau pret": {
+      "Type": "Task", "Resource": "arn:aws:states:::events:putEvents",
+      "Parameters": {"Entries": [{
+        "EventBusName": "${BUS}", "Source": "atelier.pere-noel", "DetailType": "CadeauPret",
+        "Detail": {"id.$": "$.id", "prenom.$": "$.prenom", "ville.$": "$.ville", "km.$": "$.tournee.km"}
+      }]},
+      "ResultPath": null, "End": true
+    }
+  }
+}

@@ -1,0 +1,802 @@
+[
+ {
+  "prenom": "Nathan",
+  "age": 10,
+  "ville": "Abidjan",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Nathan, j'ai 10 ans et j'habite à Abidjan. J'ai appris à nager tout seul, je suis très fier. Pour Noël, je voudrais des cartes Pokémon et un classeur pour ranger mes cartes.\n\nBisous à toi et aux lutins !\nNathan",
+  "cas": "ordinaire",
+  "numero": 1
+ },
+ {
+  "prenom": "Paul",
+  "age": 8,
+  "ville": "Bruxelles",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Paul, j'ai 8 ans et j'habite à Bruxelles. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais un classeur pour ranger mes cartes et des feutres et des crayons de couleur.\n\nJe t'aime fort, Père Noël.\nPaul",
+  "cas": "ordinaire",
+  "numero": 2
+ },
+ {
+  "prenom": "Sophie",
+  "age": 29,
+  "ville": "Fort-de-France",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Sophie et j'habite à Fort-de-France. Je voudrais des figurines à collectionner et des cartes Pokémon. Mes collègues ne sont pas au courant.\n\nMerci d'avance,\nSophie",
+  "cas": "kidulte",
+  "numero": 3
+ },
+ {
+  "prenom": "Oliver",
+  "age": 7,
+  "ville": "Londres",
+  "texte": "Dear Santa,\n\nMy name is Oliver and I am 7. I have been very good this year. For Christmas I would like a bike and a teddy bear.\n\nThank you!\nOliver",
+  "cas": "langue en",
+  "numero": 4
+ },
+ {
+  "prenom": "Léo",
+  "age": 11,
+  "ville": "Mumbai",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Léo, j'ai 11 ans et j'habite à Mumbai. J'ai été sage, enfin presque, mais j'ai fait de gros efforts. Pour Noël, je voudrais une peluche toute douce et une boîte de Lego.\n\nMerci et joyeux Noël !\nLéo",
+  "cas": "ordinaire",
+  "numero": 5
+ },
+ {
+  "prenom": "Éden",
+  "age": 8,
+  "ville": "Bruxelles",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Éden, j'ai 8 ans et j'habite à Bruxelles. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais une peluche toute douce, un robot à programmer et une boîte de Lego.\n\nBisous à toi et aux lutins !\nÉden",
+  "cas": "ordinaire",
+  "numero": 6
+ },
+ {
+  "prenom": "Lucas",
+  "age": 6,
+  "ville": "Genève",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Lucas, j'ai 6 ans et j'habite à Genève. J'ai été sage, enfin presque, mais j'ai fait de gros efforts. Pour Noël, je voudrais un classeur pour ranger mes cartes, une console et une poupée.\n\nMerci et joyeux Noël !\nLucas",
+  "cas": "ordinaire",
+  "numero": 7
+ },
+ {
+  "prenom": "Louise",
+  "age": 9,
+  "ville": "Fort-de-France",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Louise, j'ai 9 ans et j'habite à Fort-de-France. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais le maillot de foot de mon équipe et des cartes Pokémon.\n\nJe t'aime fort, Père Noël.\nLouise",
+  "cas": "ordinaire",
+  "numero": 8
+ },
+ {
+  "prenom": "Mateo",
+  "age": 6,
+  "ville": "Mexico",
+  "texte": "Querido Santa Claus:\n\nSoy Mateo. Quiero una bicicleta roja, por favor.\n\nMateo",
+  "cas": "langue es",
+  "numero": 9
+ },
+ {
+  "prenom": "Élodie",
+  "age": 32,
+  "ville": "Tokyo",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Élodie et j'habite à Tokyo. Je voudrais un puzzle de 1000 pièces et une peluche toute douce. Oui, à 32 ans.\n\nMerci d'avance,\nÉlodie",
+  "cas": "kidulte",
+  "numero": 10
+ },
+ {
+  "prenom": "Thomas",
+  "age": 45,
+  "ville": "Auckland",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Thomas et j'habite à Auckland. Je voudrais un robot à programmer. Pour mon neveu, bien sûr. Il me le prêtera.\n\nMerci d'avance,\nThomas",
+  "cas": "kidulte",
+  "numero": 11
+ },
+ {
+  "prenom": "Claire",
+  "age": 34,
+  "ville": "Montréal",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Claire et j'habite à Montréal. Depuis que les enfants dorment, je fais des maquettes. Cette année je voudrais une boîte de Lego pour adultes, la série Icons.\n\nMerci d'avance,\nClaire",
+  "cas": "kidulte",
+  "numero": 12
+ },
+ {
+  "prenom": "Léo",
+  "age": 8,
+  "ville": "Nouméa",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Léo, j'ai 8 ans et j'habite à Nouméa. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais le coffret Pokémon des 30 ans.\n\nMerci et joyeux Noël !\nLéo",
+  "cas": "ordinaire",
+  "numero": 13
+ },
+ {
+  "prenom": "Lena",
+  "age": 7,
+  "ville": "Berlin",
+  "texte": "Lieber Weihnachtsmann,\n\nich heiße Lena und bin 7 Jahre alt. Ich wünsche mir eine Puppe und ein Buch.\n\nDeine Lena",
+  "cas": "langue de",
+  "numero": 14
+ },
+ {
+  "prenom": "Inès",
+  "age": 6,
+  "ville": "Bruxelles",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Inès, j'ai 6 ans et j'habite à Bruxelles. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais des cartes Pokémon et le coffret Pokémon des 30 ans.\n\nBisous à toi et aux lutins !\nInès",
+  "cas": "ordinaire",
+  "numero": 15
+ },
+ {
+  "prenom": "Chloé",
+  "age": 5,
+  "ville": "Abidjan",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Chloé, j'ai 5 ans et j'habite à Abidjan. J'ai aidé papa et maman à mettre la table presque tous les soirs. Pour Noël, je voudrais une console et une trottinette.\n\nJe t'aime fort, Père Noël.\nChloé",
+  "cas": "ordinaire",
+  "numero": 16
+ },
+ {
+  "prenom": "Anna",
+  "age": 8,
+  "ville": "Québec",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Anna, j'ai 8 ans et j'habite à Québec. J'ai aidé papa et maman à mettre la table presque tous les soirs. Pour Noël, je voudrais un robot à programmer, le maillot de foot de mon équipe et le coffret Pokémon des 30 ans.\n\nMerci et joyeux Noël !\nAnna",
+  "cas": "ordinaire",
+  "numero": 17
+ },
+ {
+  "prenom": "Éden",
+  "age": 10,
+  "ville": "Fort-de-France",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Éden, j'ai 10 ans et j'habite à Fort-de-France. Mon petit frère a cassé tous mes jouets et je suis très triste et en colère. Pour Noël, je voudrais un jeu de société et des cartes Pokémon.\n\nBisous à toi et aux lutins !\nÉden",
+  "cas": "ton négatif",
+  "numero": 18
+ },
+ {
+  "prenom": "Manon",
+  "age": 4,
+  "ville": "Papeete",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Manon, j'ai 4 ans et j'habite à Papeete. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais des petites voitures avec un garage, des feutres et des crayons de couleur et une peluche toute douce.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nManon",
+  "cas": "ordinaire",
+  "numero": 19
+ },
+ {
+  "prenom": "Nina",
+  "age": 11,
+  "ville": "Abidjan",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Nina, j'ai 11 ans et j'habite à Abidjan. J'ai été sage, enfin presque, mais j'ai fait de gros efforts. Pour Noël, je voudrais des cartes Pokémon, un jeu de société et une console.\n\nMerci et joyeux Noël !\nNina",
+  "cas": "ordinaire",
+  "numero": 20
+ },
+ {
+  "prenom": "Victor",
+  "age": 10,
+  "ville": "Rome",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Victor, j'ai 10 ans et j'habite à Rome. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais une poupée et une boîte de Lego.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nVictor",
+  "cas": "ordinaire",
+  "numero": 21
+ },
+ {
+  "prenom": "Ambre",
+  "age": 9,
+  "ville": "Fort-de-France",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Ambre, j'ai 9 ans et j'habite à Fort-de-France. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais un kit de science avec de la chimie.\n\nMerci et joyeux Noël !\nAmbre",
+  "cas": "ordinaire",
+  "numero": 22
+ },
+ {
+  "prenom": "Rose",
+  "age": 3,
+  "ville": "Papeete",
+  "texte": "♥♥♥ 🎄🎄🎄 ♥♥♥ !!!",
+  "cas": "illisible",
+  "numero": 23
+ },
+ {
+  "prenom": "Zoé",
+  "age": 8,
+  "ville": "Papeete",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Zoé, j'ai 8 ans et j'habite à Papeete. J'ai aidé papa et maman à mettre la table presque tous les soirs. Pour Noël, je voudrais des figurines à collectionner et un vélo.\n\nJe t'aime fort, Père Noël.\nZoé",
+  "cas": "ordinaire",
+  "numero": 24
+ },
+ {
+  "prenom": "Éden",
+  "age": 4,
+  "ville": "La Réunion",
+  "texte": "🦌🦌🦌🎁🎁🎁⭐⭐⭐",
+  "cas": "illisible",
+  "numero": 25
+ },
+ {
+  "prenom": "Arthur",
+  "age": 5,
+  "ville": "Casablanca",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Arthur, j'ai 5 ans et j'habite à Casablanca. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais un jeu de société et le coffret Pokémon des 30 ans.\n\nJe t'aime fort, Père Noël.\nArthur",
+  "cas": "ordinaire",
+  "numero": 26
+ },
+ {
+  "prenom": "Lina",
+  "age": 6,
+  "ville": "New York",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Lina, j'ai 6 ans et j'habite à New York. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais un ballon de foot et une poupée.\n\nJe t'aime fort, Père Noël.\nLina",
+  "cas": "ordinaire",
+  "numero": 27
+ },
+ {
+  "prenom": "Léo",
+  "age": 11,
+  "ville": "Montréal",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Léo, j'ai 11 ans et j'habite à Montréal. J'ai appris à nager tout seul, je suis très fier. Pour Noël, je voudrais un ballon de foot et des figurines à collectionner.\n\nBisous à toi et aux lutins !\nLéo",
+  "cas": "ordinaire",
+  "numero": 28
+ },
+ {
+  "prenom": "Sacha",
+  "age": 11,
+  "ville": "Bruxelles",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Sacha, j'ai 11 ans et j'habite à Bruxelles. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais le maillot de foot de mon équipe et une trottinette.\n\nBisous à toi et aux lutins !\nSacha",
+  "cas": "ordinaire",
+  "numero": 29
+ },
+ {
+  "prenom": "Arthur",
+  "age": 5,
+  "ville": "Casablanca",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Arthur, j'ai 5 ans et j'habite à Casablanca. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais un jeu de société et le coffret Pokémon des 30 ans.\n\nJe t'aime fort, Père Noël.\nArthur",
+  "cas": "doublon",
+  "numero": 30
+ },
+ {
+  "prenom": "Lina",
+  "age": 7,
+  "ville": "Paris",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Lina, j'ai 7 ans et j'habite à Paris. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais un kit de science avec de la chimie.\n\nMerci et joyeux Noël !\nLina",
+  "cas": "ordinaire",
+  "numero": 31
+ },
+ {
+  "prenom": "Alice",
+  "age": 4,
+  "ville": "Papeete",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Alice, j'ai 4 ans et j'habite à Papeete. J'ai appris à nager tout seul, je suis très fier. Pour Noël, je voudrais un jeu de société.\n\nBisous à toi et aux lutins !\nAlice",
+  "cas": "ordinaire",
+  "numero": 32
+ },
+ {
+  "prenom": "Sacha",
+  "age": 5,
+  "ville": "Rome",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Sacha, j'ai 5 ans et j'habite à Rome. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais le coffret Pokémon des 30 ans et la poupée des KPop Demon Hunters.\n\nJe t'aime fort, Père Noël.\nSacha",
+  "cas": "ordinaire",
+  "numero": 33
+ },
+ {
+  "prenom": "Inès",
+  "age": 7,
+  "ville": "Dakar",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Inès, j'ai 7 ans et j'habite à Dakar. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais un robot à programmer, un jeu de société et une trottinette.\n\nMerci et joyeux Noël !\nInès",
+  "cas": "ordinaire",
+  "numero": 34
+ },
+ {
+  "prenom": "Maël",
+  "age": 9,
+  "ville": "Montréal",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Maël, j'ai 9 ans et j'habite à Montréal. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais des petites voitures avec un garage, une boîte de Lego et un manga.\n\nBisous à toi et aux lutins !\nMaël",
+  "cas": "ordinaire",
+  "numero": 35
+ },
+ {
+  "prenom": "Agathe",
+  "age": 8,
+  "ville": "Québec",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Agathe, j'ai 8 ans et j'habite à Québec. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais des cartes Pokémon et un jeu de société.\n\nJe t'aime fort, Père Noël.\nAgathe",
+  "cas": "ordinaire",
+  "numero": 36
+ },
+ {
+  "prenom": "Karim",
+  "age": 41,
+  "ville": "Paris",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Karim et j'habite à Paris. Je voudrais une console pour jouer avec mon fils, officiellement. Et un jeu de société pour les soirs où il gagne.\n\nMerci d'avance,\nKarim",
+  "cas": "kidulte",
+  "numero": 37
+ },
+ {
+  "prenom": "Sacha",
+  "age": 7,
+  "ville": "Dakar",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Sacha, j'ai 7 ans et j'habite à Dakar. J'ai été sage, enfin presque, mais j'ai fait de gros efforts. Pour Noël, je voudrais une console et des cartes Pokémon.\n\nMerci et joyeux Noël !\nSacha",
+  "cas": "ordinaire",
+  "numero": 38
+ },
+ {
+  "prenom": "Louise",
+  "age": 6,
+  "ville": "Nairobi",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Louise, j'ai 6 ans et j'habite à Nairobi. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais des petites voitures avec un garage et la poupée des KPop Demon Hunters.\n\nBisous à toi et aux lutins !\nLouise",
+  "cas": "ordinaire",
+  "numero": 39
+ },
+ {
+  "prenom": "Nina",
+  "age": 5,
+  "ville": "Berlin",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Nina, j'ai 5 ans et j'habite à Berlin. J'ai été sage, enfin presque, mais j'ai fait de gros efforts. Pour Noël, je voudrais la poupée des KPop Demon Hunters, un puzzle de 500 pièces et des petites voitures avec un garage.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nNina",
+  "cas": "ordinaire",
+  "numero": 40
+ },
+ {
+  "prenom": "Jules",
+  "age": 5,
+  "ville": "Berlin",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Jules, j'ai 5 ans et j'habite à Berlin. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais des cartes Pokémon et un jeu de société.\n\nJe t'aime fort, Père Noël.\nJules",
+  "cas": "ordinaire",
+  "numero": 41
+ },
+ {
+  "prenom": "Margaux",
+  "age": 6,
+  "ville": "Papeete",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Margaux, j'ai 6 ans et j'habite à Papeete. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais un robot à programmer et une poupée.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nMargaux",
+  "cas": "ordinaire",
+  "numero": 42
+ },
+ {
+  "prenom": "Adam",
+  "age": 8,
+  "ville": "Bruxelles",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Adam, j'ai 8 ans. Je voudrais que mon grand frère rentre à la maison pour Noël. C'est tout.\n\nAdam",
+  "cas": "sans vœu",
+  "numero": 43
+ },
+ {
+  "prenom": "Zoé",
+  "age": 4,
+  "ville": "Rennes",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Zoé, j'ai 4 ans et j'habite à Rennes. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais des cartes Pokémon et une console.\n\nJe t'aime fort, Père Noël.\nZoé",
+  "cas": "ordinaire",
+  "numero": 44
+ },
+ {
+  "prenom": "Nina",
+  "age": 5,
+  "ville": "Berlin",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Nina, j'ai 5 ans et j'habite à Berlin. J'ai été sage, enfin presque, mais j'ai fait de gros efforts. Pour Noël, je voudrais la poupée des KPop Demon Hunters, un puzzle de 500 pièces et des petites voitures avec un garage.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nNina",
+  "cas": "doublon",
+  "numero": 45
+ },
+ {
+  "prenom": "Raphaël",
+  "age": 7,
+  "ville": "Abidjan",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Raphaël, j'ai 7 ans et j'habite à Abidjan. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais des cartes Pokémon et des petites voitures avec un garage.\n\nBisous à toi et aux lutins !\nRaphaël",
+  "cas": "ordinaire",
+  "numero": 46
+ },
+ {
+  "prenom": "Côme",
+  "age": 11,
+  "ville": "Casablanca",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Côme, j'ai 11 ans et j'habite à Casablanca. J'ai aidé papa et maman à mettre la table presque tous les soirs. Pour Noël, je voudrais des petites voitures avec un garage et une boîte de Lego.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nCôme",
+  "cas": "ordinaire",
+  "numero": 47
+ },
+ {
+  "prenom": "Lou",
+  "age": 4,
+  "ville": "Nouméa",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Lou, j'ai 4 ans et j'habite à Nouméa. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais un vélo et un ballon de foot.\n\nJe t'aime fort, Père Noël.\nLou",
+  "cas": "ordinaire",
+  "numero": 48
+ },
+ {
+  "prenom": "Louis",
+  "age": 6,
+  "ville": "Montréal",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Louis, j'ai 6 ans et j'habite à Montréal. Je suis triste, mon meilleur copain a déménagé et l'école est nulle sans lui. Pour Noël, je voudrais une poupée et des cartes Pokémon.\n\nMerci et joyeux Noël !\nLouis",
+  "cas": "ton négatif",
+  "numero": 49
+ },
+ {
+  "prenom": "Tom",
+  "age": 7,
+  "ville": "Berlin",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Tom, j'ai 7 ans et j'habite à Berlin. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais des cartes Pokémon et le coffret Pokémon des 30 ans.\n\nMerci et joyeux Noël !\nTom",
+  "cas": "ordinaire",
+  "numero": 50
+ },
+ {
+  "prenom": "Tom",
+  "age": 9,
+  "ville": "Mumbai",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Tom, j'ai 9 ans et j'habite à Mumbai. J'ai été sage, enfin presque, mais j'ai fait de gros efforts. Pour Noël, je voudrais un jeu de société et des cartes Pokémon.\n\nBisous à toi et aux lutins !\nTom",
+  "cas": "ordinaire",
+  "numero": 51
+ },
+ {
+  "prenom": "Iris",
+  "age": 4,
+  "ville": "Bruxelles",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Iris, j'ai 4 ans et j'habite à Bruxelles. J'ai aidé papa et maman à mettre la table presque tous les soirs. Pour Noël, je voudrais un manga et une boîte de Lego.\n\nBisous à toi et aux lutins !\nIris",
+  "cas": "ordinaire",
+  "numero": 52
+ },
+ {
+  "prenom": "Léo",
+  "age": 5,
+  "ville": "Fort-de-France",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Léo, j'ai 5 ans et j'habite à Fort-de-France. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais un robot à programmer.\n\nJe t'aime fort, Père Noël.\nLéo",
+  "cas": "ordinaire",
+  "numero": 53
+ },
+ {
+  "prenom": "Iris",
+  "age": 7,
+  "ville": "Séoul",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Iris, j'ai 7 ans et j'habite à Séoul. J'ai appris à nager tout seul, je suis très fier. Pour Noël, je voudrais un vélo.\n\nJe t'aime fort, Père Noël.\nIris",
+  "cas": "ordinaire",
+  "numero": 54
+ },
+ {
+  "prenom": "Ambre",
+  "age": 6,
+  "ville": "Abidjan",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Ambre, j'ai 6 ans et j'habite à Abidjan. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais des cartes Pokémon.\n\nJe t'aime fort, Père Noël.\nAmbre",
+  "cas": "ordinaire",
+  "numero": 55
+ },
+ {
+  "prenom": "Mila",
+  "age": 6,
+  "ville": "Nouméa",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Mila, j'ai 6 ans et j'habite à Nouméa. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais un jeu de société, une poupée et un manga.\n\nJe t'aime fort, Père Noël.\nMila",
+  "cas": "ordinaire",
+  "numero": 56
+ },
+ {
+  "prenom": "Anna",
+  "age": 8,
+  "ville": "Abidjan",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Anna, j'ai 8 ans et j'habite à Abidjan. J'ai appris à nager tout seul, je suis très fier. Pour Noël, je voudrais une poupée.\n\nBisous à toi et aux lutins !\nAnna",
+  "cas": "ordinaire",
+  "numero": 57
+ },
+ {
+  "prenom": "Lucía",
+  "age": 8,
+  "ville": "Madrid",
+  "texte": "Querido Papá Noel:\n\nMe llamo Lucía y tengo 8 años. Este año me he portado muy bien. Quiero una muñeca y una pelota.\n\nMuchas gracias,\nLucía",
+  "cas": "langue es",
+  "numero": 58
+ },
+ {
+  "prenom": "Lina",
+  "age": 6,
+  "ville": "Dakar",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Lina, j'ai 6 ans et j'habite à Dakar. J'ai appris à nager tout seul, je suis très fier. Pour Noël, je voudrais des cartes Pokémon et une conteuse d'histoires audio.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nLina",
+  "cas": "ordinaire",
+  "numero": 59
+ },
+ {
+  "prenom": "Lou",
+  "age": 11,
+  "ville": "Le Cap",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Lou, j'ai 11 ans et j'habite au Cap. Mon petit frère a cassé tous mes jouets et je suis très triste et en colère. Pour Noël, je voudrais un puzzle de 500 pièces et le coffret Pokémon des 30 ans.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nLou",
+  "cas": "ton négatif",
+  "numero": 60
+ },
+ {
+  "prenom": "Côme",
+  "age": 11,
+  "ville": "Dublin",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Côme, j'ai 11 ans et j'habite à Dublin. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais des cartes Pokémon.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nCôme",
+  "cas": "ordinaire",
+  "numero": 61
+ },
+ {
+  "prenom": "Zoé",
+  "age": 6,
+  "ville": "Nouméa",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Zoé, j'ai 6 ans et j'habite à Nouméa. J'ai aidé papa et maman à mettre la table presque tous les soirs. Pour Noël, je voudrais une boîte de Lego et le maillot de foot de mon équipe.\n\nMerci et joyeux Noël !\nZoé",
+  "cas": "ordinaire",
+  "numero": 62
+ },
+ {
+  "prenom": "Margaux",
+  "age": 7,
+  "ville": "Québec",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Margaux, j'ai 7 ans et j'habite à Québec. J'ai aidé papa et maman à mettre la table presque tous les soirs. Pour Noël, je voudrais des cartes Pokémon et le maillot de foot de mon équipe.\n\nJe t'aime fort, Père Noël.\nMargaux",
+  "cas": "ordinaire",
+  "numero": 63
+ },
+ {
+  "prenom": "Léo",
+  "age": 10,
+  "ville": "Dakar",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Léo, j'ai 10 ans et j'habite à Dakar. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais le maillot de foot de mon équipe et un manga.\n\nBisous à toi et aux lutins !\nLéo",
+  "cas": "ordinaire",
+  "numero": 64
+ },
+ {
+  "prenom": "Emily",
+  "age": 9,
+  "ville": "New York",
+  "texte": "Dear Santa,\n\nI am Emily, I live in New York. Could I please have Pokemon cards and a board game? I love you Santa.\n\nEmily",
+  "cas": "langue en",
+  "numero": 65
+ },
+ {
+  "prenom": "Lucas",
+  "age": 11,
+  "ville": "Nouméa",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Lucas, j'ai 11 ans et j'habite à Nouméa. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais un ballon de foot.\n\nMerci et joyeux Noël !\nLucas",
+  "cas": "ordinaire",
+  "numero": 66
+ },
+ {
+  "prenom": "Adam",
+  "age": 7,
+  "ville": "Genève",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Adam, j'ai 7 ans et j'habite à Genève. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais une boîte de Lego, une poupée et un puzzle de 500 pièces.\n\nMerci et joyeux Noël !\nAdam",
+  "cas": "ordinaire",
+  "numero": 67
+ },
+ {
+  "prenom": "Julien",
+  "age": 38,
+  "ville": "Rome",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Julien et j'habite à Rome. Je sais, j'ai 38 ans. Mais le coffret Pokémon des 30 ans, c'est mon enfance. Et un classeur pour ranger les cartes, tant qu'à faire.\n\nMerci d'avance,\nJulien",
+  "cas": "kidulte",
+  "numero": 68
+ },
+ {
+  "prenom": "Hugo",
+  "age": 5,
+  "ville": "Dakar",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Hugo, j'ai 5 ans et j'habite à Dakar. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais la poupée des KPop Demon Hunters et le coffret Pokémon des 30 ans.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nHugo",
+  "cas": "ordinaire",
+  "numero": 69
+ },
+ {
+  "prenom": "Gabriel",
+  "age": 5,
+  "ville": "Québec",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Gabriel, j'ai 5 ans et j'habite à Québec. J'ai été sage, enfin presque, mais j'ai fait de gros efforts. Pour Noël, je voudrais des cartes Pokémon.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nGabriel",
+  "cas": "ordinaire",
+  "numero": 70
+ },
+ {
+  "prenom": "Arthur",
+  "age": 10,
+  "ville": "Bruxelles",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Arthur, j'ai 10 ans et j'habite à Bruxelles. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais des feutres et des crayons de couleur.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nArthur",
+  "cas": "ordinaire",
+  "numero": 71
+ },
+ {
+  "prenom": "Rose",
+  "age": 7,
+  "ville": "New York",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Rose, j'ai 7 ans et j'habite à New York. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais un ballon de foot et un classeur pour ranger mes cartes.\n\nMerci et joyeux Noël !\nRose",
+  "cas": "ordinaire",
+  "numero": 72
+ },
+ {
+  "prenom": "Victor",
+  "age": 9,
+  "ville": "Genève",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Victor, j'ai 9 ans et j'habite à Genève. J'ai été sage, enfin presque, mais j'ai fait de gros efforts. Pour Noël, je voudrais une poupée et une conteuse d'histoires audio.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nVictor",
+  "cas": "ordinaire",
+  "numero": 73
+ },
+ {
+  "prenom": "Rose",
+  "age": 6,
+  "ville": "Fort-de-France",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Rose, j'ai 6 ans. Je ne veux pas de jouet. Je voudrais juste qu'il neige le jour de Noël, comme dans les films.\n\nRose",
+  "cas": "sans vœu",
+  "numero": 74
+ },
+ {
+  "prenom": "Hugo",
+  "age": 9,
+  "ville": "Montréal",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Hugo, j'ai 9 ans et j'habite à Montréal. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais la poupée des KPop Demon Hunters, un kit de science avec de la chimie et une peluche toute douce.\n\nBisous à toi et aux lutins !\nHugo",
+  "cas": "ordinaire",
+  "numero": 75
+ },
+ {
+  "prenom": "Éden",
+  "age": 7,
+  "ville": "Rio de Janeiro",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Éden, j'ai 7 ans et j'habite à Rio de Janeiro. J'ai aidé papa et maman à mettre la table presque tous les soirs. Pour Noël, je voudrais une conteuse d'histoires audio.\n\nBisous à toi et aux lutins !\nÉden",
+  "cas": "ordinaire",
+  "numero": 76
+ },
+ {
+  "prenom": "Lucas",
+  "age": 11,
+  "ville": "Nouméa",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Lucas, j'ai 11 ans et j'habite à Nouméa. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais un ballon de foot.\n\nMerci et joyeux Noël !\nLucas",
+  "cas": "doublon",
+  "numero": 77
+ },
+ {
+  "prenom": "Arthur",
+  "age": 10,
+  "ville": "Papeete",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Arthur, j'ai 10 ans et j'habite à Papeete. Je suis triste, mon meilleur copain a déménagé et l'école est nulle sans lui. Pour Noël, je voudrais un jeu de société, un ballon de foot et le maillot de foot de mon équipe.\n\nMerci et joyeux Noël !\nArthur",
+  "cas": "ton négatif",
+  "numero": 78
+ },
+ {
+  "prenom": "Noah",
+  "age": 11,
+  "ville": "Nouméa",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Noah, j'ai 11 ans et j'habite à Nouméa. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais des cartes Pokémon et un manga.\n\nJe t'aime fort, Père Noël.\nNoah",
+  "cas": "ordinaire",
+  "numero": 79
+ },
+ {
+  "prenom": "Zoé",
+  "age": 6,
+  "ville": "Vancouver",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Zoé, j'ai 6 ans et j'habite à Vancouver. J'ai appris à nager tout seul, je suis très fier. Pour Noël, je voudrais des cartes Pokémon.\n\nBisous à toi et aux lutins !\nZoé",
+  "cas": "ordinaire",
+  "numero": 80
+ },
+ {
+  "prenom": "Tom",
+  "age": 7,
+  "ville": "Singapour",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Tom, j'ai 7 ans et j'habite à Singapour. Je suis fâché parce que personne ne m'écoute à la maison. Pour Noël, je voudrais un classeur pour ranger mes cartes et une console.\n\nJe t'aime fort, Père Noël.\nTom",
+  "cas": "ton négatif",
+  "numero": 81
+ },
+ {
+  "prenom": "Ambre",
+  "age": 8,
+  "ville": "Montréal",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Ambre, j'ai 8 ans et j'habite à Montréal. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais un manga et une boîte de Lego.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nAmbre",
+  "cas": "ordinaire",
+  "numero": 82
+ },
+ {
+  "prenom": "Giulia",
+  "age": 7,
+  "ville": "Rome",
+  "texte": "Caro Babbo Natale,\n\nmi chiamo Giulia e ho 7 anni. Quest'anno sono stata molto brava. Vorrei una bambola e delle carte Pokémon.\n\nGrazie!\nGiulia",
+  "cas": "langue it",
+  "numero": 83
+ },
+ {
+  "prenom": "Éden",
+  "age": 10,
+  "ville": "Casablanca",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Éden, j'ai 10 ans et j'habite à Casablanca. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais des petites voitures avec un garage et une trottinette.\n\nMerci et joyeux Noël !\nÉden",
+  "cas": "ordinaire",
+  "numero": 84
+ },
+ {
+  "prenom": "Tom",
+  "age": 11,
+  "ville": "Québec",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Tom, j'ai 11 ans et j'habite à Québec. J'ai appris à nager tout seul, je suis très fier. Pour Noël, je voudrais un robot à programmer et des petites voitures avec un garage.\n\nBisous à toi et aux lutins !\nTom",
+  "cas": "ordinaire",
+  "numero": 85
+ },
+ {
+  "prenom": "Ambre",
+  "age": 7,
+  "ville": "Genève",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Ambre, j'ai 7 ans et j'habite à Genève. Mon petit frère a cassé tous mes jouets et je suis très triste et en colère. Pour Noël, je voudrais le coffret Pokémon des 30 ans, des figurines à collectionner et une conteuse d'histoires audio.\n\nJe t'aime fort, Père Noël.\nAmbre",
+  "cas": "ton négatif",
+  "numero": 86
+ },
+ {
+  "prenom": "Côme",
+  "age": 3,
+  "ville": "Nouméa",
+  "texte": ")))))((((( 1234 5678 ????",
+  "cas": "illisible",
+  "numero": 87
+ },
+ {
+  "prenom": "Léna",
+  "age": 9,
+  "ville": "Mexico",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Léna, j'ai 9 ans et j'habite à Mexico. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais le maillot de foot de mon équipe.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nLéna",
+  "cas": "ordinaire",
+  "numero": 88
+ },
+ {
+  "prenom": "Hugo",
+  "age": 9,
+  "ville": "Rennes",
+  "texte": "Cher Papa Noël,\n\nJe m'appelle Hugo, j'ai 9 ans et j'habite à Rennes. J'ai aidé papa et maman à mettre la table presque tous les soirs. Pour Noël, je voudrais un vélo.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nHugo",
+  "cas": "ordinaire",
+  "numero": 89
+ },
+ {
+  "prenom": "Jules",
+  "age": 4,
+  "ville": "Abidjan",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Jules, j'ai 4 ans et j'habite à Abidjan. Cette année, j'ai été très sage et j'ai bien travaillé à l'école. Pour Noël, je voudrais un kit de science avec de la chimie, un manga et un classeur pour ranger mes cartes.\n\nMerci et joyeux Noël !\nJules",
+  "cas": "ordinaire",
+  "numero": 90
+ },
+ {
+  "prenom": "Jules",
+  "age": 10,
+  "ville": "Tokyo",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Jules, j'ai 10 ans et j'habite à Tokyo. J'ai été sage, enfin presque, mais j'ai fait de gros efforts. Pour Noël, je voudrais des figurines à collectionner, une trottinette et un puzzle de 500 pièces.\n\nBisous à toi et aux lutins !\nJules",
+  "cas": "ordinaire",
+  "numero": 91
+ },
+ {
+  "prenom": "Haruto",
+  "age": 9,
+  "ville": "Tokyo",
+  "texte": "サンタさんへ\n\nぼくの名前ははるとです。9さいです。ことしはいい子にしていました。クリスマスには自転車とポケモンカードがほしいです。\n\nはるとより",
+  "cas": "langue ja",
+  "numero": 92
+ },
+ {
+  "prenom": "Éden",
+  "age": 6,
+  "ville": "Nairobi",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Éden, j'ai 6 ans et j'habite à Nairobi. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais un manga et des petites voitures avec un garage.\n\nJe t'aime fort, Père Noël.\nÉden",
+  "cas": "ordinaire",
+  "numero": 93
+ },
+ {
+  "prenom": "Rose",
+  "age": 10,
+  "ville": "Abidjan",
+  "texte": "Coucou Père Noël !\n\nJe m'appelle Rose, j'ai 10 ans et j'habite à Abidjan. J'ai rangé ma chambre (deux fois). Pour Noël, je voudrais des figurines à collectionner, des feutres et des crayons de couleur et la poupée des KPop Demon Hunters.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nRose",
+  "cas": "ordinaire",
+  "numero": 94
+ },
+ {
+  "prenom": "Nina",
+  "age": 8,
+  "ville": "Rio de Janeiro",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Nina, j'ai 8 ans et j'habite à Rio de Janeiro. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais des cartes Pokémon et le maillot de foot de mon équipe.\n\nMerci et joyeux Noël !\nNina",
+  "cas": "ordinaire",
+  "numero": 95
+ },
+ {
+  "prenom": "Lou",
+  "age": 4,
+  "ville": "Dakar",
+  "texte": "~~~ ;;; ~~~ ... ///",
+  "cas": "illisible",
+  "numero": 96
+ },
+ {
+  "prenom": "Lou",
+  "age": 7,
+  "ville": "Dakar",
+  "texte": "Bonjour Père Noël,\n\nJe m'appelle Lou, j'ai 7 ans et j'habite à Dakar. J'ai appris à nager tout seul, je suis très fier. Pour Noël, je voudrais un jeu de société et des cartes Pokémon.\n\nMerci beaucoup, je laisserai des biscuits et une carotte pour les rennes.\nLou",
+  "cas": "ordinaire",
+  "numero": 97
+ },
+ {
+  "prenom": "Léna",
+  "age": 7,
+  "ville": "Madrid",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Léna, j'ai 7 ans et j'habite à Madrid. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais une boîte de Lego, un dinosaure qui rugit et un ballon de foot.\n\nJe t'aime fort, Père Noël.\nLéna",
+  "cas": "ordinaire",
+  "numero": 98
+ },
+ {
+  "prenom": "Pedro",
+  "age": 8,
+  "ville": "Rio de Janeiro",
+  "texte": "Querido Papai Noel,\n\nMeu nome é Pedro e tenho 8 anos. Fui muito bonzinho este ano. Eu queria uma bicicleta e uma bola.\n\nObrigado!\nPedro",
+  "cas": "langue pt",
+  "numero": 99
+ },
+ {
+  "prenom": "Nina",
+  "age": 8,
+  "ville": "Rio de Janeiro",
+  "texte": "Cher Père Noël,\n\nJe m'appelle Nina, j'ai 8 ans et j'habite à Rio de Janeiro. Je suis content parce que j'ai une nouvelle maîtresse très gentille. Pour Noël, je voudrais des cartes Pokémon et le maillot de foot de mon équipe.\n\nMerci et joyeux Noël !\nNina",
+  "cas": "doublon",
+  "numero": 100
+ }
+]

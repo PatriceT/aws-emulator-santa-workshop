@@ -1,0 +1,66 @@
+# Toute la démo dans Docker :  docker compose up --build   puis http://localhost:5173
+#
+# Tous les services partagent le réseau du conteneur « emulateur ». Ils se parlent donc
+# en 127.0.0.1, comme sur un poste de dev : le certificat de l'émulateur reste valide et
+# l'adresse de l'API Gateway émulée (127.0.0.1:<port aléatoire>) est joignable par le front.
+services:
+  emulateur:
+    build: { context: ., dockerfile: docker/Dockerfile.outils }
+    command: aws-emulator --telemetry off --bind 0.0.0.0
+    volumes:
+      - emulateur:/root/.aws/emulator      # identifiants et certificat générés au démarrage
+    ports:
+      - "127.0.0.1:5173:5173"   # front (l'API et Cognito passent par le relais de Vite)
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS --cacert /root/.aws/emulator/9297/ca.pem https://127.0.0.1:9297/__admin/health"]
+      interval: 2s
+      retries: 30
+
+  test:    # crée l'infra avec la CLI, joue le scénario et la charge, écrit rapport.md et .atelier.env
+    build: { context: ., dockerfile: docker/Dockerfile.outils }
+    network_mode: "service:emulateur"
+    depends_on:
+      emulateur: { condition: service_healthy }
+    volumes:
+      - .:/app
+      - emulateur:/root/.aws/emulator:ro
+    environment:
+      - SANS_CHARGE=${SANS_CHARGE:-}
+    command: bash scripts/test-emulateur.sh
+
+  lutins:  # workers d'activité Step Functions (Comprehend, Amazon Location)
+    build: { context: ., dockerfile: docker/Dockerfile.outils }
+    network_mode: "service:emulateur"
+    depends_on:
+      test: { condition: service_completed_successfully }
+    volumes:
+      - .:/app
+      - emulateur:/root/.aws/emulator:ro
+    command: >
+      bash -c "source scripts/env.sh && set -a && source .atelier.env && set +a
+      && exec python3 -u lutins/lutins.py"
+
+  frontend:
+    image: node:22-alpine
+    network_mode: "service:emulateur"
+    depends_on: [lutins]
+    working_dir: /app/frontend
+    volumes:
+      - .:/app
+      - /app/frontend/node_modules
+      - emulateur:/root/.aws/emulator:ro
+    command: sh -c "npm install --no-audit --no-fund && npm run dev -- --host 0.0.0.0"
+
+  terraform:   # à la demande :  docker compose --profile terraform run --rm terraform
+    profiles: ["terraform"]
+    build: { context: ., dockerfile: docker/Dockerfile.outils }
+    network_mode: "service:emulateur"
+    depends_on:
+      emulateur: { condition: service_healthy }
+    volumes:
+      - .:/app
+      - emulateur:/root/.aws/emulator:ro
+    command: bash scripts/test-terraform.sh
+
+volumes:
+  emulateur:

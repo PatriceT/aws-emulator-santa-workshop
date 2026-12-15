@@ -1,0 +1,14 @@
+.build/
+.atelier.env
+frontend/node_modules/
+frontend/dist/
+terraform/.terraform/
+terraform/.build/
+terraform/*.tfstate*
+__pycache__/
+scripts/.encours.sh
+.aws-travail/
+rapport-aws.md
+rapport.md
+rapport-terraform.md
+frontend/src/carte-europe.json
